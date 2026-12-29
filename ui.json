@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "theme": {
     "bg": "#F2F5F7",
     "header": "#0B6E5B",
@@ -254,9 +254,9 @@
         {
           "type": "text",
           "label": "{{diag}}",
-          "size": 11,
-          "color": "onDarkFaint",
-          "padTop": 8
+          "size": 13,
+          "color": "onDarkDim",
+          "padTop": 10
         },
         {
           "type": "flex"
@@ -280,7 +280,7 @@
         {
           "type": "text",
           "label": "{{hint}}",
-          "size": 12,
+          "size": 13,
           "color": "onDarkFaint",
           "align": "center",
           "padBottom": 22
