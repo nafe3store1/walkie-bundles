@@ -1,6 +1,6 @@
 {
-  "version": 3,
+  "version": 4,
   "url": "https://raw.githubusercontent.com/nafe3store1/walkie-bundles/main/ui.json",
-  "sha256": "2cea65f4612b010de5fa94bea51c1b7b7c8b9689929c40d6e9043bf1316437f5",
-  "sig": "MEYCIQDviafVnO5Eh/CUfWg1aXDLGUQGhtk/Li2ldxlTU527BQIhANugx5ck1y5+lA5mQD1SSTW6l5EfdxZ6EMlTDgsMtE1T"
+  "sha256": "9d2678936321de8b8f9474d825e3b80cd9e99c927cf598a98e190ae2cb55beca",
+  "sig": "MEUCIHQgqbqmio0PIV5BO2ZyK4GF4uaUWabS3fOmXNNzWwY6AiEA2wLWVupywfy/wc9moRnNLxqs3mqU/zDkEPN8iSYhBs0="
 }
